@@ -1,0 +1,9 @@
+{
+  "appId": "com.lavin.anchor",
+  "appName": "Anchor",
+  "webDir": "dist",
+  "server": {
+    "url": "https://anchor-d8ca1d63.base44.app",
+    "cleartext": false
+  }
+}
